@@ -1,0 +1,475 @@
+## run 100us
+Note: ------------------------------------------------------------
+Time: 225 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-001: default register values after reset
+Time: 225 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-001
+Time: 685 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 685 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-002: WSTRB byte merge
+Time: 685 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-002
+Time: 945 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 945 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-003: WSTRB=0000 keeps value
+Time: 945 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-003
+Time: 1205 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 1205 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-004: RO, reserved and unknown addresses
+Time: 1205 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-004
+Time: 1715 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 1715 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-005: CONTROL readback and command bits
+Time: 1715 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-005
+Time: 2225 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 2225 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-006: packet blocked while ENABLE=0
+Time: 2225 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-006
+Time: 2895 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 2895 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-007: reset in the middle of a packet
+Time: 2895 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-007
+Time: 4075 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 4075 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-008: AW/W independence, three orders
+Time: 4075 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-008
+Time: 4565 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 4565 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-009: B/R delayed ready and read capture at AR
+Time: 4565 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-009
+Time: 5095 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 5095 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-010: source pauses 1 and 3 cycles; one count per word
+Time: 5095 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @5690000 ps [seq] T-010: HIT_COUNTER(0) exp 1 got 3
+Time: 5690 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-010 (seq=1, mon=0, proto=0, idle=0)
+Time: 5935 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 5935 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-011: receiver holds READY=0; VALID and payload stable
+Time: 5935 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6375000 ps [proto] m_axis_2: payload changed before handshake
+Time: 6375 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6375000 ps [seq] T-011 payload changed while READY=0
+Time: 6375 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6385000 ps [proto] m_axis_2: payload changed before handshake
+Time: 6385 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6385000 ps [seq] T-011 payload changed while READY=0
+Time: 6385 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6395000 ps [proto] m_axis_2: VALID dropped before handshake
+Time: 6395 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6395000 ps [seq] T-011 VALID dropped while READY=0
+Time: 6395 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6395000 ps [seq] T-011 payload changed while READY=0
+Time: 6395 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6405000 ps [seq] T-011 VALID dropped while READY=0
+Time: 6405 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6405000 ps [seq] T-011 payload changed while READY=0
+Time: 6405 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6415000 ps [seq] T-011 VALID dropped while READY=0
+Time: 6415 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @6415000 ps [seq] T-011 payload changed while READY=0
+Time: 6415 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @8415000 ps [seq] T-011 first word not delivered
+Time: 8415 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @10425000 ps [seq] T-011 second word: TVALID not asserted
+Time: 10425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @10505000 ps [seq] T-011 VALID dropped before second word
+Time: 10505 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @10515000 ps [seq] T-011 VALID dropped before second word
+Time: 10515 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @10525000 ps [seq] T-011 VALID dropped before second word
+Time: 10525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @10535000 ps [seq] T-011 VALID dropped before second word
+Time: 10535 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @10545000 ps [seq] T-011 VALID dropped before second word
+Time: 10545 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-011 (seq=15, mon=0, proto=3, idle=0)
+Time: 10595 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 10595 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-012: integrity under random pauses of all participants
+Time: 10595 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @11335000 ps [proto] m_axis_2: payload changed before handshake
+Time: 11335 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @11345000 ps [proto] m_axis_2: payload changed before handshake
+Time: 11345 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @11355000 ps [proto] m_axis_2: VALID dropped before handshake
+Time: 11355 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @13345000 ps [seq] missed 3 of 3 words on m_axis_2
+Time: 13345 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @13465000 ps [mon] m_axis_2 word 0 TDATA exp 02000000000102000000000281000000 got 08004500001C0001000040110000C0A8
+Time: 13465 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @13465000 ps [proto] m_axis_2: payload changed before handshake
+Time: 13465 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @13485000 ps [proto] m_axis_2: VALID dropped before handshake
+Time: 13485 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15475000 ps [seq] missed 2 of 3 words on m_axis_2
+Time: 15475 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15605000 ps [proto] m_axis_1: payload changed before handshake
+Time: 15605 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15615000 ps [mon] m_axis_1 word 0 TDATA exp 02000000000102000000000286DD6000 got 00000000000000000000000000000000
+Time: 15615 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15615000 ps [proto] m_axis_1: payload changed before handshake
+Time: 15615 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15625000 ps [mon] m_axis_1 word 1 TDATA exp 00000008114000000000000000000000 got 000000000000111112B7000800000000
+Time: 15625 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15625000 ps [mon] m_axis_1 word 1 TKEEP exp FFFF got FFFC
+Time: 15625 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @15625000 ps [mon] m_axis_1 word 1 TLAST exp '0' got '1'
+Time: 15625 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @17625000 ps [seq] missed 2 of 4 words on m_axis_1
+Time: 17625 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @17720000 ps [seq] T-012: HIT_COUNTER(0) exp 2 got 1
+Time: 17720 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @17770000 ps [seq] T-012: HIT_COUNTER(1) exp 1 got 2
+Time: 17770 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-012 (seq=5, mon=5, proto=7, idle=0)
+Time: 17965 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 17965 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-013: PC-A: IPv4/UDP -> m_axis_2, class 0x5A
+Time: 17965 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @18520000 ps [seq] T-013: HIT_COUNTER(0) exp 1 got 3
+Time: 18520 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-013 (seq=1, mon=0, proto=0, idle=0)
+Time: 18765 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 18765 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-014: Ethernet parsing with TPID 0x8100
+Time: 18765 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @19320000 ps [seq] T-014: HIT_COUNTER(0) exp 1 got 3
+Time: 19320 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-014 (seq=1, mon=0, proto=0, idle=0)
+Time: 19565 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 19565 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-015: two tags 0x88A8 + 0x8100
+Time: 19565 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @20140000 ps [seq] T-015: HIT_COUNTER(0) exp 1 got 4
+Time: 20140 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-015 (seq=1, mon=0, proto=0, idle=0)
+Time: 20385 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 20385 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-016: IPv6/UDP: Next Header and port from L4=O+40
+Time: 20385 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @21010000 ps [seq] T-016: HIT_COUNTER(1) exp 1 got 4
+Time: 21010 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-016 (seq=1, mon=0, proto=0, idle=0)
+Time: 21205 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 21205 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-017: extended IPv4 header, IHL=6
+Time: 21205 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @21760000 ps [seq] T-017: HIT_COUNTER(0) exp 1 got 3
+Time: 21760 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-017 (seq=1, mon=0, proto=0, idle=0)
+Time: 22005 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 22005 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-018: IPv4 protocol=47, port=0; rule 2 -> m_axis_3
+Time: 22005 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @22660000 ps [seq] T-018: HIT_COUNTER(2) exp 1 got 3
+Time: 22660 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-018 (seq=1, mon=0, proto=0, idle=0)
+Time: 22805 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 22805 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-019: non-IP: protocol=0, port=0; default and rule
+Time: 22805 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @23760000 ps [seq] T-019b: HIT_COUNTER(0) exp 1 got 2
+Time: 23760 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-019 (seq=1, mon=0, proto=0, idle=0)
+Time: 24005 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 24005 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-020: invalid header: IHL=4 and Version=5
+Time: 24005 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-020
+Time: 24905 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 24905 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-021: missing port byte and truncated header
+Time: 24905 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @25135000 ps [mon] unexpected data on m_axis_1
+Time: 25135 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @25135000 ps [idle] m_axis_1: TVALID=1 on unselected output
+Time: 25135 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @25145000 ps [mon] unexpected data on m_axis_1
+Time: 25145 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @25145000 ps [idle] m_axis_1: TVALID=1 on unselected output
+Time: 25145 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @25155000 ps [mon] unexpected data on m_axis_1
+Time: 25155 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @25155000 ps [idle] m_axis_1: TVALID=1 on unselected output
+Time: 25155 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @27155000 ps [seq] event not delivered
+Time: 27155 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-021 (seq=1, mon=3, proto=0, idle=3)
+Time: 27795 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 27795 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-022: lowest matching rule index wins
+Time: 27795 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @28475000 ps [mon] unexpected data on m_axis_3
+Time: 28475 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @28475000 ps [idle] m_axis_3: TVALID=1 on unselected output
+Time: 28475 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @28485000 ps [mon] unexpected data on m_axis_3
+Time: 28485 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @28485000 ps [idle] m_axis_3: TVALID=1 on unselected output
+Time: 28485 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @28495000 ps [mon] unexpected data on m_axis_3
+Time: 28495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @28495000 ps [idle] m_axis_3: TVALID=1 on unselected output
+Time: 28495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @30495000 ps [seq] missed 3 of 3 words on m_axis_2
+Time: 30495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @30590000 ps [seq] T-022: HIT_COUNTER(0) exp 1 got 0
+Time: 30590 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @30690000 ps [seq] T-022: HIT_COUNTER(2) exp 0 got 3
+Time: 30690 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-022 (seq=3, mon=3, proto=0, idle=3)
+Time: 30835 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 30835 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-023: rule 3 with zero masks = wildcard
+Time: 30835 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @31540000 ps [seq] T-023: HIT_COUNTER(3) exp 1 got 3
+Time: 31540 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-023 (seq=1, mon=0, proto=0, idle=0)
+Time: 31635 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 31635 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-024: partial port mask 0xFFF0: match and mismatch
+Time: 31635 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @32240000 ps [seq] T-024a: HIT_COUNTER(0) exp 1 got 3
+Time: 32240 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @32580000 ps [seq] T-024b: HIT_COUNTER(0) exp 1 got 3
+Time: 32580 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-024 (seq=2, mon=0, proto=0, idle=0)
+Time: 32825 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 32825 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-025: COMMIT and DEFAULT_ACTION captured per packet
+Time: 32825 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @33665000 ps [mon] unexpected data on m_axis_0
+Time: 33665 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @33665000 ps [idle] m_axis_0: TVALID=1 on unselected output
+Time: 33665 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @33675000 ps [mon] unexpected data on m_axis_0
+Time: 33675 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @33675000 ps [idle] m_axis_0: TVALID=1 on unselected output
+Time: 33675 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @33685000 ps [mon] unexpected data on m_axis_0
+Time: 33685 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @33685000 ps [idle] m_axis_0: TVALID=1 on unselected output
+Time: 33685 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @35685000 ps [seq] missed 3 of 3 words on m_axis_2
+Time: 35685 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @35780000 ps [seq] T-025 current packet uses old rule: HIT_COUNTER(0) exp 1 got 3
+Time: 35780 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @36120000 ps [seq] T-025 next packet uses new rule: HIT_COUNTER(0) exp 2 got 6
+Time: 36120 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @36785000 ps [mon] unexpected data on m_axis_2
+Time: 36785 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @36785000 ps [idle] m_axis_2: TVALID=1 on unselected output
+Time: 36785 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @36795000 ps [mon] unexpected data on m_axis_2
+Time: 36795 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @36795000 ps [idle] m_axis_2: TVALID=1 on unselected output
+Time: 36795 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @38795000 ps [seq] missed 2 of 2 words on m_axis_1
+Time: 38795 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @38890000 ps [seq] T-025 default snapshot (old default): HIT_COUNTER(0) exp 2 got 6
+Time: 38890 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @39210000 ps [seq] T-025 default after commit: HIT_COUNTER(0) exp 2 got 6
+Time: 39210 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-025 (seq=6, mon=5, proto=0, idle=5)
+Time: 39455 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 39455 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-026: PC-B: default drop -> EVENT 0x000043A1
+Time: 39455 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: PASS T-026
+Time: 40025 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 40025 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-027: drop rule: rule index and HIT_COUNTER
+Time: 40025 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @40610000 ps [seq] T-027: HIT_COUNTER(1) exp 1 got 0
+Time: 40610 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-027 (seq=1, mon=0, proto=0, idle=0)
+Time: 40805 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 40805 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-028: exactly 128 words, TLAST on word 128; per-word TUSER
+Time: 40805 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @43860000 ps [seq] T-028: HIT_COUNTER(0) exp 1 got 128
+Time: 43860 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-028 (seq=1, mon=0, proto=0, idle=0)
+Time: 44105 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 44105 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-029: 130 words without TLAST at 128 -> overflow and recovery
+Time: 44105 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @46400000 ps [seq] T-029 after recovery: HIT_COUNTER(0) exp 1 got 3
+Time: 46400 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-029 (seq=1, mon=0, proto=0, idle=0)
+Time: 46595 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 46595 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-030: BUSY during reception and held output
+Time: 46595 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @47210000 ps [seq] T-030 after reception: HIT_COUNTER(0) exp 1 got 3
+Time: 47210 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @47485000 ps [proto] m_axis_2: payload changed before handshake
+Time: 47485 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @47495000 ps [proto] m_axis_2: payload changed before handshake
+Time: 47495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @47505000 ps [proto] m_axis_2: VALID dropped before handshake
+Time: 47505 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @49515000 ps [seq] missed 3 of 3 words on m_axis_2
+Time: 49515 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @49610000 ps [seq] T-030 after output: HIT_COUNTER(0) exp 2 got 3
+Time: 49610 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-030 (seq=3, mon=0, proto=3, idle=0)
+Time: 49855 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 49855 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-031: CLEAR_COUNTERS and command bits only with WSTRB(0)=1
+Time: 49855 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @50335000 ps [mon] unexpected data on m_axis_2
+Time: 50335 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @50335000 ps [idle] m_axis_2: TVALID=1 on unselected output
+Time: 50335 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @50345000 ps [mon] unexpected data on m_axis_2
+Time: 50345 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @50345000 ps [idle] m_axis_2: TVALID=1 on unselected output
+Time: 50345 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @50355000 ps [mon] unexpected data on m_axis_2
+Time: 50355 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @50355000 ps [idle] m_axis_2: TVALID=1 on unselected output
+Time: 50355 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_idle  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @52355000 ps [seq] missed 3 of 3 words on m_axis_0
+Time: 52355 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @52450000 ps [seq] T-031 no commit: HIT_COUNTER(0) exp 0 got 3
+Time: 52450 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @52840000 ps [seq] T-031 after commit: HIT_COUNTER(0) exp 1 got 6
+Time: 52840 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-031 (seq=3, mon=3, proto=0, idle=3)
+Time: 53495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ------------------------------------------------------------
+Time: 53495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: START T-032: random pauses, all outputs, per-word TUSER
+Time: 53495 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @54525000 ps [mon] m_axis_2 word 1 TDATA exp 001C0001000040110000C0A80101C0A8 got 0102111112B700080000000000000000
+Time: 54525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @54525000 ps [mon] m_axis_2 word 1 TKEEP exp FFFF got FFC0
+Time: 54525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @54525000 ps [mon] m_axis_2 word 1 TUSER exp 015A got 025A
+Time: 54525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @54525000 ps [mon] m_axis_2 word 1 TLAST exp '0' got '1'
+Time: 54525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @54525000 ps [proto] m_axis_2: payload changed before handshake
+Time: 54525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56525000 ps [seq] missed 1 of 3 words on m_axis_2
+Time: 56525 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56825000 ps [proto] m_axis_1: payload changed before handshake
+Time: 56825 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56835000 ps [mon] m_axis_1 word 0 TDATA exp 02000000000102000000000286DD6000 got 00000000000000000000000000000000
+Time: 56835 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56835000 ps [mon] m_axis_1 word 0 TUSER exp 0066 got 0266
+Time: 56835 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56835000 ps [proto] m_axis_1: payload changed before handshake
+Time: 56835 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56845000 ps [mon] m_axis_1 word 1 TDATA exp 00000008114000000000000000000000 got 000000000000111112B7000800000000
+Time: 56845 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56845000 ps [mon] m_axis_1 word 1 TKEEP exp FFFF got FFFC
+Time: 56845 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56845000 ps [mon] m_axis_1 word 1 TUSER exp 0166 got 0366
+Time: 56845 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @56845000 ps [mon] m_axis_1 word 1 TLAST exp '0' got '1'
+Time: 56845 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_monitor  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @58845000 ps [seq] missed 2 of 4 words on m_axis_1
+Time: 58845 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @59035000 ps [proto] m_axis_3: payload changed before handshake
+Time: 59035 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @59045000 ps [proto] m_axis_3: VALID dropped before handshake
+Time: 59045 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_proto  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @61035000 ps [seq] missed 2 of 3 words on m_axis_3
+Time: 61035 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @61130000 ps [seq] T-032: HIT_COUNTER(0) exp 2 got 6
+Time: 61130 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAIL @61180000 ps [seq] T-032: HIT_COUNTER(1) exp 1 got 2
+Time: 61180 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: FAIL T-032 (seq=5, mon=10, proto=5, idle=0)
+Time: 61375 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ============================================================
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: TOTAL TESTS: 11 PASS, 21 FAIL
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Note: ERROR COUNTERS: seq=55, mon=29, proto=18, idle=14
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-010
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-011
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-012
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-013
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-014
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-015
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-016
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-017
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-018
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-019
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-021
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-022
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-023
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-024
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-025
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-027
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-028
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-029
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-030
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-031
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Warning: FAILED TEST: T-032
+Time: 61425 ns  Iteration: 1  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
+Error: TESTS FAILED
+Time: 61525 ns  Iteration: 0  Process: /tb_axis_packet_classifier/p_stim  File: C:/Projects/SoC/training_wheels_kit/tb/tb_axis_packet_classifier.vhd
